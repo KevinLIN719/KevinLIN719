@@ -1,10 +1,9 @@
-﻿[![Jingkai Lin (Kevin) · CS Undergraduate](./assets/banner.svg)](https://personal-web-henna-ten.vercel.app/)
+﻿[![Jingkai Lin (Kevin) · CS Undergraduate](./assets/banner.svg)](https://jingkailin.vercel.app/)
 
 <p align="center">
   <strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://personal-web-henna-ten.vercel.app/">Website</a> ·
-  <a href="https://personal-web-henna-ten.vercel.app/resume.pdf">Resume (PDF)</a> ·
+  <a href="https://jingkailin.vercel.app/">Website</a> ·
   <a href="https://www.linkedin.com/in/linjingkai719">LinkedIn</a>
 </p>
 
@@ -74,4 +73,4 @@ Seeking internships and research opportunities in **backend development, data en
 ## Contact
 
 - **Email**: [jingkailin719@gmail.com](mailto:jingkailin719@gmail.com) (Primary) · [jingkalin3-c@my.cityu.edu.hk](mailto:jingkalin3-c@my.cityu.edu.hk) (CityU)
-- **Profiles**: [Website](https://personal-web-henna-ten.vercel.app/) · [GitHub](https://github.com/KevinLIN719) · [LinkedIn](https://www.linkedin.com/in/linjingkai719)
+- **Profiles**: [Website](https://jingkailin.vercel.app/) · [GitHub](https://github.com/KevinLIN719) · [LinkedIn](https://www.linkedin.com/in/linjingkai719)
