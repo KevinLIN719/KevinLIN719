@@ -1,0 +1,19 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Jingkai Lin (Kevin) · CS Undergraduate</title>
+  <desc id="desc">City University of Hong Kong. Projects, open-source contributions, and ongoing research.</desc>
+  <path fill="#0c1322" d="M0 0h1200v260H0z"/>
+  <path fill="#1a2744" d="M770 0h430v260H730z"/>
+  <path fill="#fbbf24" d="M44 54h8v152h-8z"/>
+  <path fill="#fbbf24" d="M840 62h28v21l-7 7h-21z"/>
+  <path fill="#0c1322" d="M846 67h4v7l7-7h5l-7 7 7 10h-5l-5-7-2 2v5h-4z"/>
+  <g font-family="'Segoe UI', 'PingFang SC', system-ui, sans-serif">
+    <text x="80" y="90" font-size="17" fill="#a8b4c8" letter-spacing="1.2">CITY UNIVERSITY OF HONG KONG · CS UNDERGRADUATE</text>
+    <text x="80" y="150" font-size="46" font-weight="700" fill="#f1f5f9">JINGKAI LIN / KEVIN</text>
+    <text x="80" y="196" font-size="18" fill="#cbd5e1">Backend &amp; Data Engineering · Embodied AI · Local-first Tools</text>
+    <text x="882" y="83" font-size="18" font-weight="700" font-family="Consolas, ui-monospace, monospace" fill="#fbbf24">KEVIN.DEV</text>
+    <text x="840" y="142" font-size="22" font-weight="600" fill="#f1f5f9">@KevinLIN719</text>
+    <text x="840" y="176" font-size="15" font-family="Consolas, ui-monospace, monospace" fill="#a8b4c8">Hong Kong SAR / UTC+8</text>
+  </g>
+  <path fill="#4a5c3a" d="M80 220h220v3H80z"/>
+  <path fill="#334870" d="M840 198h250v1H840z"/>
+</svg>
