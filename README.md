@@ -1,9 +1,9 @@
-﻿[![Jingkai Lin (Kevin) · CS Undergraduate](./assets/banner.svg)](https://jingkailin.vercel.app/)
+﻿[![Jingkai Lin (Kevin) · CS Undergraduate](./assets/banner.svg)](https://jingkailin.com/)
 
 <p align="center">
   <strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://jingkailin.vercel.app/">Website</a> ·
+  <a href="https://jingkailin.com/">Website</a> ·
   <a href="https://www.linkedin.com/in/linjingkai719">LinkedIn</a>
 </p>
 
@@ -73,4 +73,4 @@ Seeking internships and research opportunities in **backend development, data en
 ## Contact
 
 - **Email**: [jingkailin719@gmail.com](mailto:jingkailin719@gmail.com) (Primary) · [jingkalin3-c@my.cityu.edu.hk](mailto:jingkalin3-c@my.cityu.edu.hk) (CityU)
-- **Profiles**: [Website](https://jingkailin.vercel.app/) · [GitHub](https://github.com/KevinLIN719) · [LinkedIn](https://www.linkedin.com/in/linjingkai719)
+- **Profiles**: [Website](https://jingkailin.com/) · [GitHub](https://github.com/KevinLIN719) · [LinkedIn](https://www.linkedin.com/in/linjingkai719)

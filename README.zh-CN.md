@@ -1,9 +1,9 @@
-[![林竞凯（Kevin）· 香港城市大学计算机科学本科生](./assets/banner.svg)](https://jingkailin.vercel.app/)
+[![林竞凯（Kevin）· 香港城市大学计算机科学本科生](./assets/banner.svg)](https://jingkailin.com/)
 
 <p align="center">
   <a href="./README.md">English</a> · <strong>简体中文</strong>
   &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://jingkailin.vercel.app/">个人网站</a> ·
+  <a href="https://jingkailin.com/">个人网站</a> ·
   <a href="https://www.linkedin.com/in/linjingkai719">LinkedIn</a>
 </p>
 
@@ -73,4 +73,4 @@
 ## 联系我
 
 - **邮箱**：[jingkailin719@gmail.com](mailto:jingkailin719@gmail.com)（主邮箱）· [jingkalin3-c@my.cityu.edu.hk](mailto:jingkalin3-c@my.cityu.edu.hk)（学校邮箱 · CityU）
-- **主页**：[个人网站](https://jingkailin.vercel.app/) · [GitHub](https://github.com/KevinLIN719) · [LinkedIn](https://www.linkedin.com/in/linjingkai719)
+- **主页**：[个人网站](https://jingkailin.com/) · [GitHub](https://github.com/KevinLIN719) · [LinkedIn](https://www.linkedin.com/in/linjingkai719)
